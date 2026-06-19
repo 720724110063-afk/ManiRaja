@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Manimaran | Personal Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:#0077ff;
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+section{
+    max-width:1000px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.about,
+.skills,
+.contact{
+    background:white;
+    margin-bottom:20px;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2{
+    margin-bottom:20px;
+    color:#0077ff;
+}
+
+/* Skills Graph */
+.skill{
+    margin-bottom:20px;
+}
+
+.skill span{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.bar{
+    width:100%;
+    background:#e0e0e0;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.progress{
+    height:28px;
+    line-height:28px;
+    color:white;
+    text-align:center;
+    font-weight:bold;
+}
+
+.html{
+    width:90%;
+    background:#0077ff;
+}
+
+.css{
+    width:85%;
+    background:#0077ff;
+}
+
+.javascript{
+    width:75%;
+    background:#0077ff;
+}
+
+.python{
+    width:80%;
+    background:#0077ff;
+}
+
+.webdesign{
+    width:85%;
+    background:#0077ff;
+}
+
+.contact a{
+    color:#0077ff;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    background:#222;
+    color:white;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1> MY WEB PAGE</h1>
+    <p>Student | Web Developer | Creator</p>
+</header>
+
+<section>
+
+    <div class="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I'm Manimaran, a passionate student interested in
+            technology, web development, and digital innovation.
+            I enjoy learning new skills and building creative projects.
+        </p>
+    </div>
+
+    <div class="skills">
+        <h2>My Skills</h2>
+
+        <div class="skill">
+            <span>HTML</span>
+            <div class="bar">
+                <div class="progress html">90%</div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>CSS</span>
+            <div class="bar">
+                <div class="progress css">85%</div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>JavaScript</span>
+            <div class="bar">
+                <div class="progress javascript">75%</div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>Python</span>
+            <div class="bar">
+                <div class="progress python">80%</div>
+            </div>
+        </div>
+
+        <div class="skill">
+            <span>Web Design</span>
+            <div class="bar">
+                <div class="progress webdesign">85%</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="contact">
+        <h2>Contact Me</h2>
+        <p>Email: yourname@email.com</p>
+        <p>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></p>
+        <p>GitHub: <a href="#">github.com/yourgithub</a></p>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Manimaran. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
